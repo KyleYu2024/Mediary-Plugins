@@ -1,0 +1,76 @@
+{
+  "api_version": 1,
+  "id": "mediary-doorbell",
+  "name": "日志异常门铃",
+  "version": "1.0.0",
+  "description": "通过带 HMAC-SHA256 签名的 Webhook 推送日志异常、剧集缺排播时间与总集数未验证事件，适配自建门铃或外部 Agent。",
+  "events": [
+    "logs.anomaly",
+    "subscriptions.schedule_missing",
+    "subscriptions.total_unverified"
+  ],
+  "webhook_url_field": "webhook_url",
+  "events_setting_field": "events",
+  "signing_secret_field": "signing_secret",
+  "secret_fields": [
+    "signing_secret"
+  ],
+  "requested_scopes": [],
+  "settings_schema": {
+    "sections": [
+      {
+        "title": "门铃配置",
+        "fields": [
+          {
+            "key": "$enabled",
+            "label": "启用门铃",
+            "type": "switch",
+            "default": false
+          },
+          {
+            "key": "webhook_url",
+            "label": "Webhook 地址",
+            "type": "text",
+            "span": 2,
+            "placeholder": "http://192.168.1.50:9100/webhook",
+            "help": "填写门铃接收端的 HTTP/HTTPS 地址（支持局域网、Docker 内网或公网 HTTPS）。"
+          },
+          {
+            "key": "signing_secret",
+            "label": "Webhook 签名密钥",
+            "type": "text",
+            "span": 2,
+            "placeholder": "与接收端 DOORBELL_SECRET 保持一致",
+            "help": "用于计算 X-Mediary-Signature（HMAC-SHA256），保存后将自动脱敏。"
+          },
+          {
+            "key": "events",
+            "label": "订阅事件",
+            "type": "multiselect",
+            "span": 2,
+            "default": [
+              "logs.anomaly",
+              "subscriptions.schedule_missing",
+              "subscriptions.total_unverified"
+            ],
+            "options": [
+              {
+                "value": "logs.anomaly",
+                "label": "日志异常告警 (logs.anomaly)"
+              },
+              {
+                "value": "subscriptions.schedule_missing",
+                "label": "剧集缺少排播时间 (subscriptions.schedule_missing)"
+              },
+              {
+                "value": "subscriptions.total_unverified",
+                "label": "剧集总集数未验证 (subscriptions.total_unverified)"
+              }
+            ],
+            "help": "默认全选；取消勾选对应事件后，Mediary 将不再向门铃投递该事件。"
+          }
+        ]
+      }
+    ]
+  }
+}
