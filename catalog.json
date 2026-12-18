@@ -157,6 +157,41 @@
       }
     },
     {
+      "id": "mediary-doorbell",
+      "name": "日志异常门铃",
+      "version": "1.0.0",
+      "description": "通过带 HMAC-SHA256 签名的 Webhook 推送日志异常、剧集缺排播时间与总集数未验证事件，适配自建门铃或外部 Agent。",
+      "author": "Mediary",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/mediary-doorbell-v1.0.0/official/mediary-doorbell",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/mediary-doorbell-v1.0.0/official/mediary-doorbell",
+      "license": "MIT",
+      "api_version": 1,
+      "min_mediary_version": "3.6.9",
+      "permissions": [],
+      "artifacts": {
+        "linux-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/mediary-doorbell-v1.0.0/mediary-doorbell-v1.0.0-linux-amd64.tar.gz",
+          "sha256": "ff619b2d9ff4728d84f01e11fb9fcf0ffa64d2cbb9afb20bd26f8683a746dcf7",
+          "size": 1591
+        },
+        "linux-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/mediary-doorbell-v1.0.0/mediary-doorbell-v1.0.0-linux-arm64.tar.gz",
+          "sha256": "ff619b2d9ff4728d84f01e11fb9fcf0ffa64d2cbb9afb20bd26f8683a746dcf7",
+          "size": 1591
+        },
+        "darwin-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/mediary-doorbell-v1.0.0/mediary-doorbell-v1.0.0-darwin-amd64.tar.gz",
+          "sha256": "ff619b2d9ff4728d84f01e11fb9fcf0ffa64d2cbb9afb20bd26f8683a746dcf7",
+          "size": 1591
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/mediary-doorbell-v1.0.0/mediary-doorbell-v1.0.0-darwin-arm64.tar.gz",
+          "sha256": "ff619b2d9ff4728d84f01e11fb9fcf0ffa64d2cbb9afb20bd26f8683a746dcf7",
+          "size": 1591
+        }
+      }
+    },
+    {
       "id": "mediplug",
       "name": "MediPlug 插件源与 GitHub 桥接",
       "version": "1.1.6",
