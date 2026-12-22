@@ -485,6 +485,31 @@
           "size": 2116720
         }
       }
+    },
+    {
+      "id": "douyin-rank",
+      "name": "抖音影视榜单",
+      "version": "1.1.0",
+      "description": "浏览抖音剧集/院线电影/网络电影/综艺热度榜（实时/日/周），并按配置定时自动订阅到 Mediary",
+      "author": "anxiaoyang666",
+      "homepage": "https://github.com/anxiaoyang666/mediary-douyin-rank",
+      "source": "https://github.com/anxiaoyang666/mediary-douyin-rank",
+      "license": "MIT",
+      "api_version": 1,
+      "min_mediary_version": "3.6.15",
+      "permissions": [
+        "catalog:read",
+        "subscriptions:read",
+        "subscriptions:write",
+        "notifications:send"
+      ],
+      "artifacts": {
+        "linux-amd64": {
+          "url": "https://github.com/anxiaoyang666/mediary-douyin-rank/releases/download/v1.1.0/douyin-rank-v1.1.0-linux-amd64.tar.gz",
+          "sha256": "0bc6aaa77cf2b44337df14957d60c91375e9fcbf4dc9ce77fa361dd9c93f1b33",
+          "size": 38219
+        }
+      }
     }
   ]
 }
