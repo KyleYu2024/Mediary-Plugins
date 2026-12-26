@@ -23,7 +23,6 @@ const pluginIds = [
   'tmdb-trending',
   'subscribe-reminder',
   'seerr',
-  'pt-site-message',
   'hdhive-trending',
 ];
 const minimumMediaryVersions = {
@@ -36,7 +35,6 @@ const minimumMediaryVersions = {
   'tmdb-trending': '0.8.1',
   'subscribe-reminder': '0.8.10',
   seerr: '1.9.0',
-  'pt-site-message': '1.9.9',
   'hdhive-trending': '2.6.1',
 };
 const releaseBase = `https://github.com/KyleYu2024/Mediary-Plugins/releases/download/${releaseTag}`;
