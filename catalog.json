@@ -434,44 +434,6 @@
           "size": 2185479
         }
       }
-    },
-    {
-      "id": "tmdb-trending",
-      "name": "TMDB 热门",
-      "version": "0.3.0",
-      "description": "按国内剧集、国外剧集、国内电影、国外电影和动漫浏览 TMDB 热门内容",
-      "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/tmdb-trending",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
-      "license": "MIT",
-      "api_version": 1,
-      "min_mediary_version": "0.8.1",
-      "permissions": [
-        "catalog:read",
-        "subscriptions:read"
-      ],
-      "artifacts": {
-        "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/tmdb-trending-v0.3.0-linux-amd64.tar.gz",
-          "sha256": "2c9f418b8bc40592a22dd833cd8a815c4838cccb24b04dcc31fca366d2cf1ffc",
-          "size": 2327222
-        },
-        "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/tmdb-trending-v0.3.0-linux-arm64.tar.gz",
-          "sha256": "a05821e8d12e3451f2a1392bf3d40802917f256d41c9a7cb10e93d2e40422885",
-          "size": 2332303
-        },
-        "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/tmdb-trending-v0.3.0-darwin-amd64.tar.gz",
-          "sha256": "dc31b6858b0cd8d2c295d58d89026581a11f0b08e44483d09d5b5147e12565bc",
-          "size": 2181143
-        },
-        "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/tmdb-trending-v0.3.0-darwin-arm64.tar.gz",
-          "sha256": "ee75049fa99802465b0db65026c6b0190cb643d0605bdbe0a13b83ba9a5a07c1",
-          "size": 2116720
-        }
-      }
     }
   ]
 }
