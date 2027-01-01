@@ -88,3 +88,7 @@ url = "2.5"
 [[bin]]
 name = "site-adapter-plugin"
 path = "site-adapter/src/main.rs"
+
+[[bin]]
+name = "mediary-mcp-plugin"
+path = "mediary-mcp/src/main.rs"
