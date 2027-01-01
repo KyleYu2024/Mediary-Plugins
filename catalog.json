@@ -143,46 +143,6 @@
       }
     },
     {
-      "id": "hdhive-trending",
-      "name": "影巢趋势",
-      "version": "0.1.1",
-      "description": "每 6 小时读取影巢 TG 频道的官组发布，按 Mediary 二级分类自动创建订阅",
-      "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/hdhive-trending",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
-      "license": "MIT",
-      "api_version": 1,
-      "min_mediary_version": "2.6.1",
-      "permissions": [
-        "catalog:read",
-        "filters:read",
-        "subscriptions:read",
-        "subscriptions:write"
-      ],
-      "artifacts": {
-        "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-linux-amd64.tar.gz",
-          "sha256": "e9785fc0b15fd297857edb06a805e3bb8bc17a7acb65fb8855794285039fa4a6",
-          "size": 3097268
-        },
-        "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-linux-arm64.tar.gz",
-          "sha256": "4e03e1300b07619698f2e32493bad7f0169dbeb5ecd357ed4d5de68d20856fab",
-          "size": 3108939
-        },
-        "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-darwin-amd64.tar.gz",
-          "sha256": "cf35a7fbab76d0d99d06b5a060297045731f186e9fe4edacd2fb8496619a5632",
-          "size": 2912911
-        },
-        "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-darwin-arm64.tar.gz",
-          "sha256": "2fa7950ab63c4b1814939802898d98958ef9738a4614d168e4ab14ed14f5e5ce",
-          "size": 2800754
-        }
-      }
-    },
-    {
       "id": "maoyan-rank",
       "name": "猫眼榜单订阅",
       "version": "0.2.5",
