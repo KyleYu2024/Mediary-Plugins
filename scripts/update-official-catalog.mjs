@@ -23,6 +23,7 @@ const pluginIds = [
   'subscribe-reminder',
   'seerr',
   'hdhive-trending',
+  'mediary-mcp',
 ];
 const minimumMediaryVersions = {
   '115-checkin': '1.8.0',
@@ -34,6 +35,7 @@ const minimumMediaryVersions = {
   'subscribe-reminder': '0.8.10',
   seerr: '1.9.0',
   'hdhive-trending': '2.6.1',
+  'mediary-mcp': '3.6.9',
 };
 const releaseBase = `https://github.com/KyleYu2024/Mediary-Plugins/releases/download/${releaseTag}`;
 

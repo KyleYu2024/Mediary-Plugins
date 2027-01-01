@@ -1,0 +1,37 @@
+{
+  "api_version": 1,
+  "id": "mediary-mcp",
+  "name": "Mediary MCP 外部托管服务",
+  "version": "0.1.0",
+  "description": "独立 stdio MCP Server，复用 Mediary 现有插件 API，供 Claude、Cursor、GPT 等支持 MCP 的外部 AI 客户端托管订阅、排播回写、巡查日志与下载状态。",
+  "requested_scopes": [
+    "dashboard:read",
+    "subscriptions:read",
+    "subscriptions:write",
+    "downloads:read",
+    "downloader:read",
+    "logs:read"
+  ],
+  "auto_grant_scopes": false,
+  "settings_schema": {
+    "sections": [
+      {
+        "title": "启用与授权",
+        "fields": [
+          {
+            "key": "$enabled",
+            "label": "启用插件令牌",
+            "type": "switch",
+            "default": false,
+            "help": "开启并在下方勾选所需权限后，即可在外部 AI 客户端中使用本插件生成的 API Token 作为 MEDIARY_TOKEN。"
+          }
+        ]
+      },
+      {
+        "title": "接入说明",
+        "alert": "本插件为独立 stdio MCP Server，不会在 Mediary 宿主内常驻运行。请在运行 AI 客户端（Claude Desktop / Claude Code / Cursor 等）的机器上下载对应平台安装包中的 plugin 可执行文件，配置环境变量 MEDIARY_BASE_URL 与 MEDIARY_TOKEN 即可接入。注意：排播与总集数回写（/schedule、/total-episodes）受宿主安全护栏保护、拒绝插件令牌，如需使用排播回写请改用 Mediary 系统 API Token（设置 → 安全 → API Token）。",
+        "fields": []
+      }
+    ]
+  }
+}
