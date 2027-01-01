@@ -1359,7 +1359,10 @@ mod tests {
 
     #[test]
     fn derives_year_from_maoyan_release_age() {
-        assert_eq!(year_from_release_info("上映2天"), Some(Local::now().year()));
+        assert_eq!(
+            year_from_release_info("上映2天"),
+            Some((Local::now() - ChronoDuration::days(2)).year())
+        );
         assert_eq!(year_from_release_info(""), None);
     }
 

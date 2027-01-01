@@ -91,7 +91,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p dist
-          for plugin_id in 115-checkin smzdm-checkin douban-coming-notice douban-wish maoyan-rank pansou tmdb-trending subscribe-reminder seerr pt-site-message telegram-resource hdhive-trending; do
+          for plugin_id in 115-checkin smzdm-checkin douban-coming-notice douban-wish maoyan-rank pansou tmdb-trending subscribe-reminder seerr pt-site-message telegram-resource hdhive-trending mediary-mcp; do
             version=$(node -p "JSON.parse(require('fs').readFileSync('official/${plugin_id}/plugin.json')).version")
             package_dir="package-${plugin_id}"
             mkdir -p "${package_dir}"
@@ -108,7 +108,7 @@ jobs:
               cp "official/${plugin_id}/README.md" "${package_dir}/README.md"
               package_files+=(README.md)
             fi
-            if [[ "${plugin_id}" == "hdhive-trending" ]]; then
+            if [[ "${plugin_id}" == "hdhive-trending" || "${plugin_id}" == "mediary-mcp" ]]; then
               cp "official/${plugin_id}/README.md" "${package_dir}/README.md"
               package_files+=(README.md)
             fi
