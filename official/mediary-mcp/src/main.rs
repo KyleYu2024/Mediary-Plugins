@@ -10,7 +10,7 @@ use crate::client::{MediaryClient, MediaryConfig};
 use crate::mcp::McpServer;
 
 pub const SERVER_NAME: &str = "mediary-mcp";
-pub const SERVER_VERSION: &str = "0.1.0";
+pub const SERVER_VERSION: &str = "0.1.1";
 
 fn print_help() {
     eprintln!(
@@ -36,6 +36,20 @@ async fn main() {
     }
     if args.iter().any(|arg| arg == "-V" || arg == "--version") {
         println!("{SERVER_NAME} {SERVER_VERSION}");
+        return;
+    }
+
+    if env::var("MEDIARY_PLUGIN_ACTION")
+        .ok()
+        .is_some_and(|v| !v.trim().is_empty())
+    {
+        println!(
+            "{}",
+            serde_json::json!({
+                "status": "ok",
+                "notice": "mediary-mcp 为独立 stdio MCP Server，请在外部 AI 客户端中配置启动本程序并设置 MEDIARY_BASE_URL 与 MEDIARY_TOKEN。"
+            })
+        );
         return;
     }
 
