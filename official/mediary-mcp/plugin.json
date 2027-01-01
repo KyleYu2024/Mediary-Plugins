@@ -25,14 +25,13 @@
             "key": "$enabled",
             "label": "启用插件令牌",
             "type": "switch",
-            "default": false,
-            "help": "开启并在下方勾选所需权限后，即可在外部 AI 客户端中使用本插件生成的 API Token 作为 MEDIARY_TOKEN。"
+            "default": false
           }
         ]
       },
       {
         "title": "接入说明",
-        "alert": "本插件为独立 stdio MCP Server，不会在 Mediary 宿主内常驻运行。请在运行 AI 客户端（Claude Desktop / Claude Code / Cursor 等）的机器上使用已安装的 plugin 可执行文件（或从插件主页下载对应平台包），配置环境变量 MEDIARY_BASE_URL 与 MEDIARY_TOKEN 即可接入。排播与总集数回写（/schedule、/total-episodes）在 Mediary 3.6.9–3.7.3 版本请使用系统 API Token（设置 → 安全 → API Token）。",
+        "alert": "独立 stdio MCP Server，不常驻宿主。在外部 AI 客户端配置 plugin 可执行文件路径，并设置环境变量 MEDIARY_BASE_URL 与 MEDIARY_TOKEN 即可接入。",
         "fields": []
       }
     ]
