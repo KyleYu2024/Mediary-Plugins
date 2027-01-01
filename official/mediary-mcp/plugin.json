@@ -8,6 +8,7 @@
     "dashboard:read",
     "subscriptions:read",
     "subscriptions:write",
+    "schedule:write",
     "downloads:read",
     "downloader:read",
     "logs:read"
@@ -29,7 +30,7 @@
       },
       {
         "title": "接入说明",
-        "alert": "本插件为独立 stdio MCP Server，不会在 Mediary 宿主内常驻运行。请在运行 AI 客户端（Claude Desktop / Claude Code / Cursor 等）的机器上下载对应平台安装包中的 plugin 可执行文件，配置环境变量 MEDIARY_BASE_URL 与 MEDIARY_TOKEN 即可接入。注意：排播与总集数回写（/schedule、/total-episodes）受宿主安全护栏保护、拒绝插件令牌，如需使用排播回写请改用 Mediary 系统 API Token（设置 → 安全 → API Token）。",
+        "alert": "本插件为独立 stdio MCP Server，不会在 Mediary 宿主内常驻运行。请在运行 AI 客户端（Claude Desktop / Claude Code / Cursor 等）的机器上下载对应平台安装包中的 plugin 可执行文件，配置环境变量 MEDIARY_BASE_URL 与 MEDIARY_TOKEN 即可接入。排播与总集数回写（/schedule、/total-episodes）在 Mediary 3.7.4+ 中只需勾选 schedule:write 权限即可直接使用插件令牌；3.6.9–3.7.3 版本请改用 Mediary 系统 API Token（设置 → 安全 → API Token）。",
         "fields": []
       }
     ]

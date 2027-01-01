@@ -21,18 +21,19 @@
 
 Mediary 现有 API 支持两种 `MEDIARY_TOKEN` 接入模式：
 
-1. **插件 API Token（推荐用于只读巡查与订阅搜索，遵循最小权限原则）**
+1. **插件 API Token（推荐，遵循最小权限原则）**
    - 在 Mediary「插件中心」安装并启用 **Mediary MCP 外部托管服务**，勾选所需权限后复制插件 API Token。
    - 所需 Scope：
      - `dashboard:read`（仪表盘总览与活动下载数）
      - `subscriptions:read`（订阅列表、详情、当日更新剧集）
      - `subscriptions:write`（触发订阅搜索）
+     - `schedule:write`（回写单集排播与冻结确认总集数，Mediary `>= 3.7.4` 支持）
      - `downloads:read`（下载列表、下载历史、整理历史）
      - `downloader:read`（下载器信息与实时种子列表）
      - `logs:read`（运行与巡查日志查询）
-2. **系统 API Token（需要排播/总集数回写时使用）**
-   - Mediary 宿主安全护栏规定 `POST /api/subscriptions/:id/schedule` 与 `POST /api/subscriptions/:id/total-episodes` **显式拒绝插件令牌**（返回 `403 plugin_forbidden`）。
-   - 如需在外部 AI 中执行排播回写或总集数冻结，请将 `MEDIARY_TOKEN` 配置为 Mediary **系统 API Token**（Mediary「设置 → 安全 → API Token」），即可同时使用全部 14 个工具。
+2. **系统 API Token（兼容 Mediary `3.6.9`–`3.7.3` 执行排播回写）**
+   - Mediary `3.7.4` 起已支持通过 `schedule:write` scope 为插件令牌放行排播与总集数回写；未勾选该 scope 仍返回 `403 plugin_forbidden`。
+   - 若宿主尚未升级到 `3.7.4`，可将 `MEDIARY_TOKEN` 配置为 Mediary **系统 API Token**（Mediary「设置 → 安全 → API Token」），即可同时使用全部 14 个工具。
 
 ## 获取可执行文件
 
@@ -144,8 +145,8 @@ claude mcp add mediary \
 | `mediary_get_subscription_detail` | `GET /api/subscriptions/:id/detail` | `subscriptions:read` | 获取单订阅每集入库状态、下载记录与可选日志 |
 | `mediary_list_airing_subscriptions` | `GET /api/plugin/subscriptions/airing` | `subscriptions:read` | 查询当日或指定日期更新的剧集订阅 |
 | `mediary_search_subscription` | `POST /api/subscriptions/:id/search` | `subscriptions:write` | 触发指定订阅立即执行全站搜索 |
-| `mediary_writeback_schedule` | `POST /api/subscriptions/:id/schedule` | 系统 API Token | 回写单集排播日期/精确播出时间 |
-| `mediary_writeback_total_episodes` | `POST /api/subscriptions/:id/total-episodes` | 系统 API Token | 回写并冻结已确认的季总集数 |
+| `mediary_writeback_schedule` | `POST /api/subscriptions/:id/schedule` | `schedule:write`（或系统 API Token） | 回写单集排播日期/精确播出时间 |
+| `mediary_writeback_total_episodes` | `POST /api/subscriptions/:id/total-episodes` | `schedule:write`（或系统 API Token） | 回写并冻结已确认的季总集数 |
 | `mediary_get_logs` | `GET /api/logs` | `logs:read` | 按范围/日期/游标分页查询巡查与运行日志，支持关键词过滤 |
 | `mediary_list_downloads` | `GET /api/downloads` | `downloads:read` | 查看监控中的下载任务与进度 |
 | `mediary_get_active_downloads` | `GET /api/dashboard/active-downloads` | `dashboard:read` | 获取当前活动下载数量 |
@@ -163,4 +164,4 @@ MEDIARY_BASE_URL="http://127.0.0.1:8000" MEDIARY_TOKEN="test" \
 
 ## 兼容性
 
-- 最低 Mediary 版本：`3.6.9`（排播与总集数回写端点自 `3.6.9` 起提供；其余查询类工具兼容更早版本）。
+- 最低 Mediary 版本：`3.6.9`（排播与总集数回写端点自 `3.6.9` 起提供；通过插件令牌 `schedule:write` 回写自 `3.7.4` 起支持）。

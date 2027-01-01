@@ -177,7 +177,7 @@ pub fn tool_definitions() -> Vec<Value> {
         ),
         tool_def(
             "mediary_writeback_schedule",
-            "Write back an episode air schedule via POST /api/subscriptions/{id}/schedule. Provide air_date (YYYY-MM-DD) and/or air_at (RFC3339). Note: Mediary host guardrail requires System API Token (not a plugin token).",
+            "Write back an episode air schedule via POST /api/subscriptions/{id}/schedule. Provide air_date (YYYY-MM-DD) and/or air_at (RFC3339). Requires scope schedule:write (Mediary >= 3.7.4) or System API Token.",
             json!({
                 "type": "object",
                 "required": ["subscription_id", "episode_number", "source", "confidence"],
@@ -230,7 +230,7 @@ pub fn tool_definitions() -> Vec<Value> {
         ),
         tool_def(
             "mediary_writeback_total_episodes",
-            "Write back and freeze confirmed total episodes for a TV subscription via POST /api/subscriptions/{id}/total-episodes. Note: Mediary host guardrail requires System API Token (not a plugin token).",
+            "Write back and freeze confirmed total episodes for a TV subscription via POST /api/subscriptions/{id}/total-episodes. Requires scope schedule:write (Mediary >= 3.7.4) or System API Token.",
             json!({
                 "type": "object",
                 "required": ["subscription_id", "total_episodes", "source", "confidence"],

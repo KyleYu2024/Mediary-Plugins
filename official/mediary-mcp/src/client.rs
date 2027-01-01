@@ -220,7 +220,7 @@ impl MediaryClient {
 
         let hint = match (status, code.as_deref()) {
             (StatusCode::FORBIDDEN, Some("plugin_forbidden")) => Some(
-                "Mediary host guardrail rejects plugin tokens for schedule/total-episodes writeback. Configure MEDIARY_TOKEN with your Mediary System API Token (Settings -> Security -> API Token) to enable writeback."
+                "Grant the `schedule:write` scope to this plugin in Mediary Plugin Center (Mediary >= 3.7.4), or configure MEDIARY_TOKEN with your Mediary System API Token (Settings -> Security -> API Token)."
                     .to_string(),
             ),
             (StatusCode::UNAUTHORIZED, _) => Some(
