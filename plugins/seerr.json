@@ -4,8 +4,8 @@
   "version": "0.1.0",
   "description": "将 Seerr 已批准的媒体请求转换为 Mediary 订阅，支持多季拆分、幂等和拒绝同步",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/seerr",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official/seerr",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "1.9.0",
@@ -16,23 +16,23 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-linux-amd64.tar.gz",
-      "sha256": "d9e0d937d352f3dd29595840405f708a42b734f09711bf964c1ee5cd38f3dba7",
-      "size": 2334426
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/seerr-v0.1.0-linux-amd64.tar.gz",
+      "sha256": "dde4b1538e7481db29a5b89cc23f1d867e8306adc217fc008546ad03e98af0a7",
+      "size": 2334435
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-linux-arm64.tar.gz",
-      "sha256": "341222fbb203c640b6d5c08c12b907926a7d923bea91e41810f043c44156cfc3",
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/seerr-v0.1.0-linux-arm64.tar.gz",
+      "sha256": "0f31b7cb808030592f712786ac507f85d8d0bd25d638ef10da8323c9cdbf9881",
       "size": 2333209
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-darwin-amd64.tar.gz",
-      "sha256": "a5102f78a321ee591c85c21ca77e8afd6092a30836a5fe51dd891b8c9ca721b9",
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/seerr-v0.1.0-darwin-amd64.tar.gz",
+      "sha256": "cf2b3c9786c1d8d2fb53c3336534f775bf921ef8e9b161b7f3d00f7d53be2907",
       "size": 2192953
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-darwin-arm64.tar.gz",
-      "sha256": "4558ac46dc39f2426d12e27663af880edef92babfbb2e5c3aba995a33f0b9913",
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/seerr-v0.1.0-darwin-arm64.tar.gz",
+      "sha256": "ba8db6ff176126c0ffbd52998871a0fc84e247c2d5bf27a30cad7c842c816585",
       "size": 2121035
     }
   }

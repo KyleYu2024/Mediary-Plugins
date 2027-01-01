@@ -4,8 +4,8 @@
   "version": "0.1.4",
   "description": "每天汇总当天更新的剧集订阅，按播出时间发送清晰的追更提醒，按企业微信 512 字节上限自动分页",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/subscribe-reminder",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official/subscribe-reminder",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "0.8.10",
@@ -16,24 +16,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-linux-amd64.tar.gz",
-      "sha256": "fe40b36402e02c8fd152d2d2a5199bbec5d8889f21252fb5c98e150c146f2274",
-      "size": 2397745
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/subscribe-reminder-v0.1.4-linux-amd64.tar.gz",
+      "sha256": "c7eb69d15fc9fb6a4e6360daddcad87c63eb06f15e462bdda6f65e50d5e097ff",
+      "size": 2397748
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-linux-arm64.tar.gz",
-      "sha256": "6310fdecb3615ba86fcf0d28b3a289376e8e6a7d7bf4c2c3fbd04e34dfd2333a",
-      "size": 2408402
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/subscribe-reminder-v0.1.4-linux-arm64.tar.gz",
+      "sha256": "70fd9f517aece429daabcabadc3a95baddf3693513fb8931a72e5b1c99b57248",
+      "size": 2408347
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-darwin-amd64.tar.gz",
-      "sha256": "d0ba37cbe72056fd99204d38e648dca5e61c98f79c59093290c77b73acc7ce6b",
-      "size": 2255366
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/subscribe-reminder-v0.1.4-darwin-amd64.tar.gz",
+      "sha256": "e19825f671fab46c0782a3b115709db2679fbaec27c32523ed20cfa378429c3d",
+      "size": 2255362
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-darwin-arm64.tar.gz",
-      "sha256": "f759bced4eebc9f1ed06f83ca7950e5451d19a3775f9dbf05d4b93ca6e33f4ab",
-      "size": 2192392
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/subscribe-reminder-v0.1.4-darwin-arm64.tar.gz",
+      "sha256": "4b35abe049812b282f9ba29384ab544b2176e04ddad03b5bb11f93ece0fc529f",
+      "size": 2192391
     }
   }
 }

@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "description": "监控豆瓣即将开播剧集，按想看热度与开播时间自动订阅并发送提醒",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/douban-coming-notice",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official/douban-coming-notice",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official",
   "license": "GPL-3.0-only",
   "api_version": 1,
   "min_mediary_version": "0.8.10",
@@ -17,23 +17,23 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-linux-amd64.tar.gz",
-      "sha256": "16579229c4e1fcd547c70483e37407c97ac62677845e7f82fb7d36519fb2e9fc",
-      "size": 3177616
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/douban-coming-notice-v1.0.0-linux-amd64.tar.gz",
+      "sha256": "1eb01b1ce8bc0cd4211fee9f5b6633d8d06b457cada8476730d00246ac384d57",
+      "size": 3177619
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-linux-arm64.tar.gz",
-      "sha256": "ce29861cc3d39f6d200e155851db25a8c79370e59258e13f17366d74fc62c917",
-      "size": 3202146
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/douban-coming-notice-v1.0.0-linux-arm64.tar.gz",
+      "sha256": "2e1363dfd4a628a5d3cd38ff82c535833e95b4cdfc195d65c0acd1f5e2b26edf",
+      "size": 3202547
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-darwin-amd64.tar.gz",
-      "sha256": "e36beb24c113788d69698504a5d4426aa38d65ecf935b3b5b1b6e934c921e323",
-      "size": 2988519
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/douban-coming-notice-v1.0.0-darwin-amd64.tar.gz",
+      "sha256": "fddfdba9752c42b72de7a9a0ad201d15a7cff458e5276dc5f5e0502700544fbc",
+      "size": 2988516
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-darwin-arm64.tar.gz",
-      "sha256": "2a0b6e35933a9119f3d23faea1857201fec13bcdb241f48c9d87c86627d18bb4",
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/douban-coming-notice-v1.0.0-darwin-arm64.tar.gz",
+      "sha256": "7cf4c161b1802d5cebdd2d7251f5937b08f1906a1cfaba738a1485ef2b07940d",
       "size": 2888794
     }
   }

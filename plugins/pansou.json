@@ -4,8 +4,8 @@
   "version": "0.2.0",
   "description": "聚合搜索 115 分享、磁力与 ed2k 资源；115 分享和 ed2k 进入 FlowLink 转存整理，磁力提交 115 离线下载",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/pansou",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official/pansou",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "1.8.0",
@@ -14,24 +14,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-linux-amd64.tar.gz",
-      "sha256": "d2d0874234061865d2e793a7e1d690d04fc840d2aea6ce7cad7bbca71af6f21e",
-      "size": 2340268
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/pansou-v0.2.0-linux-amd64.tar.gz",
+      "sha256": "71cf0369517b73272547d8c8a7ba7a65dbe114b423b6a610624cda9505670a6b",
+      "size": 2340266
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-linux-arm64.tar.gz",
-      "sha256": "5c1a01d6a853b5b47ea4a47b821b806e8c67adbdc0f15ff037b561a31ad9f472",
-      "size": 2342793
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/pansou-v0.2.0-linux-arm64.tar.gz",
+      "sha256": "3dc1511a5fbc334a12a320fde506d4734408d11e7a6483ad4b44c9f040b09059",
+      "size": 2342792
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-darwin-amd64.tar.gz",
-      "sha256": "e76365a72d56a06896407c8ff0b46a4fc978d1b80129136bd308a0c9295a8444",
-      "size": 2200940
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/pansou-v0.2.0-darwin-amd64.tar.gz",
+      "sha256": "e6cd8c57781eff8c4be58a7cbaf8e9b787e1b079ab8076dcf174a0c84051e839",
+      "size": 2200949
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-darwin-arm64.tar.gz",
-      "sha256": "29342aaab7f571d4150a15a0c5f4ffb9fbf35896be8635ce7abdad64912edd7d",
-      "size": 2135399
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/pansou-v0.2.0-darwin-arm64.tar.gz",
+      "sha256": "101f0bf3da4674831854ed5e030e754d2b613132edb52f1d91ff4f2ede6e5978",
+      "size": 2135401
     }
   }
 }

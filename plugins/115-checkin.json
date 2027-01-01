@@ -4,8 +4,8 @@
   "version": "0.1.3",
   "description": "使用独立配置的 115 Cookie 执行安卓端积分签到，并可定时发送结果通知",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/115-checkin",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official/115-checkin",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.50/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "1.8.0",
@@ -14,24 +14,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-linux-amd64.tar.gz",
-      "sha256": "5be3990e988cb15c80e354a56473d84915b3ce8cef9084dd6cd01003aefef039",
-      "size": 2346450
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/115-checkin-v0.1.3-linux-amd64.tar.gz",
+      "sha256": "0705bf173fb4e4bebbdfc7fb8a2cd2e4fc6ea75bff97c499f9c77f3115224b08",
+      "size": 2346457
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-linux-arm64.tar.gz",
-      "sha256": "06684570b765a033dbd852fdb1f5c9e87f48bbf6ad890cf81ccc9ef7b4305034",
-      "size": 2358911
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/115-checkin-v0.1.3-linux-arm64.tar.gz",
+      "sha256": "cf80c1b5ce8083b34b4f053f20025d63212664b22a4298d3d6c79bff7a6c39a7",
+      "size": 2358905
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-darwin-amd64.tar.gz",
-      "sha256": "b29751958a407b17addb3cb44a3d1ee78fc12960fdefeafc2b1d357a98b34c44",
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/115-checkin-v0.1.3-darwin-amd64.tar.gz",
+      "sha256": "b4877ed63fec3f29b9b9c0ee20a547951e2a28343c674a1858094d07fb49d100",
       "size": 2206410
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-darwin-arm64.tar.gz",
-      "sha256": "df8a642e194a1fdff4748e1b029d4bbe8dceb80932339a0d14f86730cb96c2fe",
-      "size": 2146739
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.50/115-checkin-v0.1.3-darwin-arm64.tar.gz",
+      "sha256": "31d8f5d3509d5386280e7e13f5e6cfd1434b8cf655fcd4ac9edb57477cf33969",
+      "size": 2146741
     }
   }
 }
