@@ -4,8 +4,8 @@
   "version": "0.2.5",
   "description": "定时读取猫眼榜单，解析 TMDB 后自动创建 Mediary 订阅",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/maoyan-rank",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/maoyan-rank",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "0.7.7",
@@ -16,24 +16,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-linux-amd64.tar.gz",
-      "sha256": "428a024562a1807f2178bd4ec56b6574e834e59c8482b9ab2df8ac6eb11ae253",
-      "size": 3242904
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-linux-amd64.tar.gz",
+      "sha256": "818d1db6e9f6eec92daa706b4658991699ce0f0f1e774fed2e93cbc4190973b4",
+      "size": 3230454
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-linux-arm64.tar.gz",
-      "sha256": "4c78e91559599c5b51b0860032e03eea4de751b190399a112e477360d9f1a325",
-      "size": 3243748
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-linux-arm64.tar.gz",
+      "sha256": "7f7482c06ce02f2d51317e72724d84e79b9bff87777e38a6211ee29200267aee",
+      "size": 3236064
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-darwin-amd64.tar.gz",
-      "sha256": "7ea0879d9e3367931073f5e3b8426642e493714001b440a1383475daceb3bc5b",
-      "size": 3044950
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-darwin-amd64.tar.gz",
+      "sha256": "e4836143906bfbae93d6b1da653b1e79d435e988677d0095e14f36502aeb993d",
+      "size": 3038538
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-darwin-arm64.tar.gz",
-      "sha256": "b1357da8bb1616c5b823c0bd0190a69bd673772b54cb239d54b14b3f3f030113",
-      "size": 2920015
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-darwin-arm64.tar.gz",
+      "sha256": "f80302142b3d6fdca54e196ff90d4c92cdf65a990d5ae54f17eaa772df0d06bf",
+      "size": 2922671
     }
   }
 }

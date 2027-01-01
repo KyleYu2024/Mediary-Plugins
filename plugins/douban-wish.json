@@ -4,8 +4,8 @@
   "version": "1.0.1",
   "description": "同步一个或多个豆瓣用户最近标记的想看影视，识别 TMDB 后自动创建 Mediary 订阅",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/douban-wish",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/douban-wish",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
   "license": "GPL-3.0-only",
   "api_version": 1,
   "min_mediary_version": "0.7.7",
@@ -16,24 +16,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-linux-amd64.tar.gz",
-      "sha256": "b2db056b388d655f7d6fa366f8f75f1089f550edaae594947ddb80427ba52452",
-      "size": 3195763
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-linux-amd64.tar.gz",
+      "sha256": "9876c65837c47b15178d1bbfc815d5d6e5d143b5ad02fd56da31772bd27a4583",
+      "size": 3185397
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-linux-arm64.tar.gz",
-      "sha256": "1a33ac55ccaa95ebd32fbd72d1b08348b341b375fe859b2098b482b0f5e2d436",
-      "size": 3209915
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-linux-arm64.tar.gz",
+      "sha256": "d3b53af13f37fcbb7697e19a7208d66858bdbde714a64e837cbf3b13b4f4f48c",
+      "size": 3208161
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-darwin-amd64.tar.gz",
-      "sha256": "3b50a357af748810da5e4cec48d4298cd457b17f4860fb9562ce3a909e2e66aa",
-      "size": 2998106
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-darwin-amd64.tar.gz",
+      "sha256": "45d34fefe0c2e05c9a0685b5908204866438c816fda2b81ec990d621de331588",
+      "size": 2996669
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-darwin-arm64.tar.gz",
-      "sha256": "8eb4d2559b3d45f3c6b83284702a1a858f04209b1bf7ea596c73d1d522fa2919",
-      "size": 2887463
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-darwin-arm64.tar.gz",
+      "sha256": "71894c5615355b3b3346a1f872128f7a572a3a7c81be7b67464cd1a6c0512b03",
+      "size": 2898614
     }
   }
 }

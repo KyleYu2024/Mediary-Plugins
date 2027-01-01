@@ -4,8 +4,8 @@
   "version": "0.1.4",
   "description": "使用什么值得买 App 接口为单个账号执行每日签到，支持协议回退和失效通知",
   "author": "Mediary",
-  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/smzdm-checkin",
-  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/smzdm-checkin",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
   "license": "MIT",
   "api_version": 1,
   "min_mediary_version": "1.9.4",
@@ -15,24 +15,24 @@
   ],
   "artifacts": {
     "linux-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-linux-amd64.tar.gz",
-      "sha256": "3496c1d00ccba750740e38633c3a3c64d9fb6b6cad65fa6af6d82b071cde4253",
-      "size": 2244336
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-linux-amd64.tar.gz",
+      "sha256": "0687b48242a0a261401fdb52de910fcd9c862bfee1a28b35fb226eacd541df33",
+      "size": 2237248
     },
     "linux-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-linux-arm64.tar.gz",
-      "sha256": "c347a9fd778ac36c5d2acccbe197ff524fade956044a4f6e9431e24d6e2ac6b8",
-      "size": 2226841
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-linux-arm64.tar.gz",
+      "sha256": "7f95ead5569d46719c80617d13cb1c5e1c13c61159e9ecf43cddac3af5c88397",
+      "size": 2227653
     },
     "darwin-amd64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-darwin-amd64.tar.gz",
-      "sha256": "33dccf59fb63fe247cd3cc16be07b4e4aa0d9e114f9144ecaedf0a92e61ee7aa",
-      "size": 2103044
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-darwin-amd64.tar.gz",
+      "sha256": "1f339a11c1e4702fe79f2fa379234ba8374919c0debfeb1be8f684f5587554ff",
+      "size": 2104271
     },
     "darwin-arm64": {
-      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-darwin-arm64.tar.gz",
-      "sha256": "195fce551f94b0a54e3d9e7985c9ce185f2aadd41dfc17c6aeeb170779d1320c",
-      "size": 2012065
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-darwin-arm64.tar.gz",
+      "sha256": "885cc39b9ecc1c116d19b19aaccd6bb55044512075796cb062308f7889f27bb1",
+      "size": 2019283
     }
   }
 }

@@ -1,0 +1,43 @@
+{
+  "id": "mediary-mcp",
+  "name": "Mediary MCP 外部托管服务",
+  "version": "0.1.0",
+  "description": "独立 stdio MCP Server，复用 Mediary 现有插件 API，供 Claude、Cursor、GPT 等支持 MCP 的外部 AI 客户端托管订阅、排播回写、巡查日志与下载状态。",
+  "author": "Mediary",
+  "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/mediary-mcp",
+  "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+  "license": "MIT",
+  "api_version": 1,
+  "min_mediary_version": "3.6.9",
+  "permissions": [
+    "dashboard:read",
+    "subscriptions:read",
+    "subscriptions:write",
+    "schedule:write",
+    "downloads:read",
+    "downloader:read",
+    "logs:read"
+  ],
+  "artifacts": {
+    "linux-amd64": {
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-linux-amd64.tar.gz",
+      "sha256": "d2de34feae8eddb585f4bb191c8feed44d0aed1a6bcde8a256c8ed5591abbe8c",
+      "size": 2409369
+    },
+    "linux-arm64": {
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-linux-arm64.tar.gz",
+      "sha256": "7e2e1422d729442f7ac834181e47fc9eeeb4883e8c4b2c883b664313ea582da1",
+      "size": 2419735
+    },
+    "darwin-amd64": {
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-darwin-amd64.tar.gz",
+      "sha256": "d0c3849f355e74708d41a52a635cfb683bb518e20f66bbbf650f01d64b981a92",
+      "size": 2275476
+    },
+    "darwin-arm64": {
+      "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-darwin-arm64.tar.gz",
+      "sha256": "397fa1659766602a5549d32993031593d302438db9e461ce9ede7a048a69a8fc",
+      "size": 2204714
+    }
+  }
+}

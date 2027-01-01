@@ -7,8 +7,8 @@
       "version": "0.1.3",
       "description": "使用独立配置的 115 Cookie 执行安卓端积分签到，并可定时发送结果通知",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/115-checkin",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/115-checkin",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "1.8.0",
@@ -17,24 +17,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/115-checkin-v0.1.3-linux-amd64.tar.gz",
-          "sha256": "597a0f680a478db09ba2372c55b60b3a0f33fc1ed7f653a91a7bbdfe9a1d7c85",
-          "size": 2354270
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-linux-amd64.tar.gz",
+          "sha256": "5be3990e988cb15c80e354a56473d84915b3ce8cef9084dd6cd01003aefef039",
+          "size": 2346450
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/115-checkin-v0.1.3-linux-arm64.tar.gz",
-          "sha256": "7ecdb45b7acdaee89c90e49f4b354d297d8221c4e039cb66447de0fdc5335956",
-          "size": 2361578
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-linux-arm64.tar.gz",
+          "sha256": "06684570b765a033dbd852fdb1f5c9e87f48bbf6ad890cf81ccc9ef7b4305034",
+          "size": 2358911
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/115-checkin-v0.1.3-darwin-amd64.tar.gz",
-          "sha256": "aedf497bf944a67e6b211af87e0ed15c713ef45213e0b9aead257b914e8e9636",
-          "size": 2206912
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-darwin-amd64.tar.gz",
+          "sha256": "b29751958a407b17addb3cb44a3d1ee78fc12960fdefeafc2b1d357a98b34c44",
+          "size": 2206410
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/115-checkin-v0.1.3-darwin-arm64.tar.gz",
-          "sha256": "005c22a774312bbc48d0a0eb32b47ab65f812518185ec068e1035169ed4f3e9e",
-          "size": 2144020
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/115-checkin-v0.1.3-darwin-arm64.tar.gz",
+          "sha256": "df8a642e194a1fdff4748e1b029d4bbe8dceb80932339a0d14f86730cb96c2fe",
+          "size": 2146739
         }
       }
     },
@@ -44,8 +44,8 @@
       "version": "1.0.0",
       "description": "监控豆瓣即将开播剧集，按想看热度与开播时间自动订阅并发送提醒",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/douban-coming-notice",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/douban-coming-notice",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "GPL-3.0-only",
       "api_version": 1,
       "min_mediary_version": "0.8.10",
@@ -57,24 +57,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-coming-notice-v1.0.0-linux-amd64.tar.gz",
-          "sha256": "16516c55329c1b4f3f7bc1625ef990ea3f989fa771faa216078e809f9031bfd8",
-          "size": 3188159
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-linux-amd64.tar.gz",
+          "sha256": "16579229c4e1fcd547c70483e37407c97ac62677845e7f82fb7d36519fb2e9fc",
+          "size": 3177616
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-coming-notice-v1.0.0-linux-arm64.tar.gz",
-          "sha256": "94296b367d0ee048c15de29435bc4a78fb0c01b5b450eeb6b1415c15135e7ef4",
-          "size": 3202012
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-linux-arm64.tar.gz",
+          "sha256": "ce29861cc3d39f6d200e155851db25a8c79370e59258e13f17366d74fc62c917",
+          "size": 3202146
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-coming-notice-v1.0.0-darwin-amd64.tar.gz",
-          "sha256": "7a2924cdc63b3fd5bbba4ff562bfd18e5fbbe2406c23b6b0c669686937bc8d33",
-          "size": 2989150
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-darwin-amd64.tar.gz",
+          "sha256": "e36beb24c113788d69698504a5d4426aa38d65ecf935b3b5b1b6e934c921e323",
+          "size": 2988519
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-coming-notice-v1.0.0-darwin-arm64.tar.gz",
-          "sha256": "3275b93572c998319b94c5b8f200f6709d138b76b3c8c907093994b4f5f88ece",
-          "size": 2877647
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-coming-notice-v1.0.0-darwin-arm64.tar.gz",
+          "sha256": "2a0b6e35933a9119f3d23faea1857201fec13bcdb241f48c9d87c86627d18bb4",
+          "size": 2888794
         }
       }
     },
@@ -84,8 +84,8 @@
       "version": "1.0.1",
       "description": "同步一个或多个豆瓣用户最近标记的想看影视，识别 TMDB 后自动创建 Mediary 订阅",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/douban-wish",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/douban-wish",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "GPL-3.0-only",
       "api_version": 1,
       "min_mediary_version": "0.7.7",
@@ -96,24 +96,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-linux-amd64.tar.gz",
-          "sha256": "b2db056b388d655f7d6fa366f8f75f1089f550edaae594947ddb80427ba52452",
-          "size": 3195763
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-linux-amd64.tar.gz",
+          "sha256": "9876c65837c47b15178d1bbfc815d5d6e5d143b5ad02fd56da31772bd27a4583",
+          "size": 3185397
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-linux-arm64.tar.gz",
-          "sha256": "1a33ac55ccaa95ebd32fbd72d1b08348b341b375fe859b2098b482b0f5e2d436",
-          "size": 3209915
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-linux-arm64.tar.gz",
+          "sha256": "d3b53af13f37fcbb7697e19a7208d66858bdbde714a64e837cbf3b13b4f4f48c",
+          "size": 3208161
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-darwin-amd64.tar.gz",
-          "sha256": "3b50a357af748810da5e4cec48d4298cd457b17f4860fb9562ce3a909e2e66aa",
-          "size": 2998106
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-darwin-amd64.tar.gz",
+          "sha256": "45d34fefe0c2e05c9a0685b5908204866438c816fda2b81ec990d621de331588",
+          "size": 2996669
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/douban-wish-v1.0.1-darwin-arm64.tar.gz",
-          "sha256": "8eb4d2559b3d45f3c6b83284702a1a858f04209b1bf7ea596c73d1d522fa2919",
-          "size": 2887463
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/douban-wish-v1.0.1-darwin-arm64.tar.gz",
+          "sha256": "71894c5615355b3b3346a1f872128f7a572a3a7c81be7b67464cd1a6c0512b03",
+          "size": 2898614
         }
       }
     },
@@ -143,13 +143,53 @@
       }
     },
     {
+      "id": "hdhive-trending",
+      "name": "影巢趋势",
+      "version": "0.1.1",
+      "description": "每 6 小时读取影巢 TG 频道的官组发布，按 Mediary 二级分类自动创建订阅",
+      "author": "Mediary",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/hdhive-trending",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+      "license": "MIT",
+      "api_version": 1,
+      "min_mediary_version": "2.6.1",
+      "permissions": [
+        "catalog:read",
+        "filters:read",
+        "subscriptions:read",
+        "subscriptions:write"
+      ],
+      "artifacts": {
+        "linux-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-linux-amd64.tar.gz",
+          "sha256": "e9785fc0b15fd297857edb06a805e3bb8bc17a7acb65fb8855794285039fa4a6",
+          "size": 3097268
+        },
+        "linux-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-linux-arm64.tar.gz",
+          "sha256": "4e03e1300b07619698f2e32493bad7f0169dbeb5ecd357ed4d5de68d20856fab",
+          "size": 3108939
+        },
+        "darwin-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-darwin-amd64.tar.gz",
+          "sha256": "cf35a7fbab76d0d99d06b5a060297045731f186e9fe4edacd2fb8496619a5632",
+          "size": 2912911
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/hdhive-trending-v0.1.1-darwin-arm64.tar.gz",
+          "sha256": "2fa7950ab63c4b1814939802898d98958ef9738a4614d168e4ab14ed14f5e5ce",
+          "size": 2800754
+        }
+      }
+    },
+    {
       "id": "maoyan-rank",
       "name": "猫眼榜单订阅",
       "version": "0.2.5",
       "description": "定时读取猫眼榜单，解析 TMDB 后自动创建 Mediary 订阅",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/maoyan-rank",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/maoyan-rank",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "0.7.7",
@@ -160,24 +200,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-linux-amd64.tar.gz",
-          "sha256": "428a024562a1807f2178bd4ec56b6574e834e59c8482b9ab2df8ac6eb11ae253",
-          "size": 3242904
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-linux-amd64.tar.gz",
+          "sha256": "818d1db6e9f6eec92daa706b4658991699ce0f0f1e774fed2e93cbc4190973b4",
+          "size": 3230454
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-linux-arm64.tar.gz",
-          "sha256": "4c78e91559599c5b51b0860032e03eea4de751b190399a112e477360d9f1a325",
-          "size": 3243748
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-linux-arm64.tar.gz",
+          "sha256": "7f7482c06ce02f2d51317e72724d84e79b9bff87777e38a6211ee29200267aee",
+          "size": 3236064
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-darwin-amd64.tar.gz",
-          "sha256": "7ea0879d9e3367931073f5e3b8426642e493714001b440a1383475daceb3bc5b",
-          "size": 3044950
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-darwin-amd64.tar.gz",
+          "sha256": "e4836143906bfbae93d6b1da653b1e79d435e988677d0095e14f36502aeb993d",
+          "size": 3038538
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/maoyan-rank-v0.2.5-darwin-arm64.tar.gz",
-          "sha256": "b1357da8bb1616c5b823c0bd0190a69bd673772b54cb239d54b14b3f3f030113",
-          "size": 2920015
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/maoyan-rank-v0.2.5-darwin-arm64.tar.gz",
+          "sha256": "f80302142b3d6fdca54e196ff90d4c92cdf65a990d5ae54f17eaa772df0d06bf",
+          "size": 2922671
         }
       }
     },
@@ -217,6 +257,49 @@
       }
     },
     {
+      "id": "mediary-mcp",
+      "name": "Mediary MCP 外部托管服务",
+      "version": "0.1.0",
+      "description": "独立 stdio MCP Server，复用 Mediary 现有插件 API，供 Claude、Cursor、GPT 等支持 MCP 的外部 AI 客户端托管订阅、排播回写、巡查日志与下载状态。",
+      "author": "Mediary",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/mediary-mcp",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
+      "license": "MIT",
+      "api_version": 1,
+      "min_mediary_version": "3.6.9",
+      "permissions": [
+        "dashboard:read",
+        "subscriptions:read",
+        "subscriptions:write",
+        "schedule:write",
+        "downloads:read",
+        "downloader:read",
+        "logs:read"
+      ],
+      "artifacts": {
+        "linux-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-linux-amd64.tar.gz",
+          "sha256": "d2de34feae8eddb585f4bb191c8feed44d0aed1a6bcde8a256c8ed5591abbe8c",
+          "size": 2409369
+        },
+        "linux-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-linux-arm64.tar.gz",
+          "sha256": "7e2e1422d729442f7ac834181e47fc9eeeb4883e8c4b2c883b664313ea582da1",
+          "size": 2419735
+        },
+        "darwin-amd64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-darwin-amd64.tar.gz",
+          "sha256": "d0c3849f355e74708d41a52a635cfb683bb518e20f66bbbf650f01d64b981a92",
+          "size": 2275476
+        },
+        "darwin-arm64": {
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/mediary-mcp-v0.1.0-darwin-arm64.tar.gz",
+          "sha256": "397fa1659766602a5549d32993031593d302438db9e461ce9ede7a048a69a8fc",
+          "size": 2204714
+        }
+      }
+    },
+    {
       "id": "mediplug",
       "name": "MediPlug 插件源与 GitHub 桥接",
       "version": "1.1.6",
@@ -246,8 +329,8 @@
       "version": "0.2.0",
       "description": "聚合搜索 115 分享、磁力与 ed2k 资源；115 分享和 ed2k 进入 FlowLink 转存整理，磁力提交 115 离线下载",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/pansou",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/pansou",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "1.8.0",
@@ -256,24 +339,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/pansou-v0.2.0-linux-amd64.tar.gz",
-          "sha256": "c0e05f9dc05e5ef73cef3ca6a3c5ccf611d817c25ce2a67f75c8734bb2aa78e6",
-          "size": 2347563
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-linux-amd64.tar.gz",
+          "sha256": "d2d0874234061865d2e793a7e1d690d04fc840d2aea6ce7cad7bbca71af6f21e",
+          "size": 2340268
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/pansou-v0.2.0-linux-arm64.tar.gz",
-          "sha256": "82db191bf57dfd0b8b02f75e1575308e03cab02f9987a2354ef6a129b1de64f7",
-          "size": 2343613
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-linux-arm64.tar.gz",
+          "sha256": "5c1a01d6a853b5b47ea4a47b821b806e8c67adbdc0f15ff037b561a31ad9f472",
+          "size": 2342793
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/pansou-v0.2.0-darwin-amd64.tar.gz",
-          "sha256": "722be494ea7ef1ed0f309ac77af7c7a2b058a00f217ca9dd093bc69bf0426fcd",
-          "size": 2202004
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-darwin-amd64.tar.gz",
+          "sha256": "e76365a72d56a06896407c8ff0b46a4fc978d1b80129136bd308a0c9295a8444",
+          "size": 2200940
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/pansou-v0.2.0-darwin-arm64.tar.gz",
-          "sha256": "b2470a8f55fd175791007a68b1fc64129f55c45a566e9212ce4d59a6f046c406",
-          "size": 2129643
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/pansou-v0.2.0-darwin-arm64.tar.gz",
+          "sha256": "29342aaab7f571d4150a15a0c5f4ffb9fbf35896be8635ce7abdad64912edd7d",
+          "size": 2135399
         }
       }
     },
@@ -325,8 +408,8 @@
       "version": "0.1.0",
       "description": "将 Seerr 已批准的媒体请求转换为 Mediary 订阅，支持多季拆分、幂等和拒绝同步",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/seerr",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/seerr",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "1.9.0",
@@ -337,24 +420,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/seerr-v0.1.0-linux-amd64.tar.gz",
-          "sha256": "b04b46bd14bdf8ab265a6fe5d6a68c44fcbe79c87130d77c922341e793a50b0f",
-          "size": 2340216
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-linux-amd64.tar.gz",
+          "sha256": "d9e0d937d352f3dd29595840405f708a42b734f09711bf964c1ee5cd38f3dba7",
+          "size": 2334426
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/seerr-v0.1.0-linux-arm64.tar.gz",
-          "sha256": "41df0071da575153d275146caf4e043094a49effea55846b8a86f5cd483610cd",
-          "size": 2321292
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-linux-arm64.tar.gz",
+          "sha256": "341222fbb203c640b6d5c08c12b907926a7d923bea91e41810f043c44156cfc3",
+          "size": 2333209
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/seerr-v0.1.0-darwin-amd64.tar.gz",
-          "sha256": "09873c99f3659b307a2dcb5c9e2b0f555c57699dc20564f4341c7067b342b249",
-          "size": 2190986
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-darwin-amd64.tar.gz",
+          "sha256": "a5102f78a321ee591c85c21ca77e8afd6092a30836a5fe51dd891b8c9ca721b9",
+          "size": 2192953
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/seerr-v0.1.0-darwin-arm64.tar.gz",
-          "sha256": "3ee93bc6e29ae54004a146ab3cf0aa205ed37c2d56a19f03812286d449a236f6",
-          "size": 2099191
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/seerr-v0.1.0-darwin-arm64.tar.gz",
+          "sha256": "4558ac46dc39f2426d12e27663af880edef92babfbb2e5c3aba995a33f0b9913",
+          "size": 2121035
         }
       }
     },
@@ -364,8 +447,8 @@
       "version": "0.1.4",
       "description": "使用什么值得买 App 接口为单个账号执行每日签到，支持协议回退和失效通知",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/smzdm-checkin",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/smzdm-checkin",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "1.9.4",
@@ -375,24 +458,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-linux-amd64.tar.gz",
-          "sha256": "3496c1d00ccba750740e38633c3a3c64d9fb6b6cad65fa6af6d82b071cde4253",
-          "size": 2244336
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-linux-amd64.tar.gz",
+          "sha256": "0687b48242a0a261401fdb52de910fcd9c862bfee1a28b35fb226eacd541df33",
+          "size": 2237248
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-linux-arm64.tar.gz",
-          "sha256": "c347a9fd778ac36c5d2acccbe197ff524fade956044a4f6e9431e24d6e2ac6b8",
-          "size": 2226841
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-linux-arm64.tar.gz",
+          "sha256": "7f95ead5569d46719c80617d13cb1c5e1c13c61159e9ecf43cddac3af5c88397",
+          "size": 2227653
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-darwin-amd64.tar.gz",
-          "sha256": "33dccf59fb63fe247cd3cc16be07b4e4aa0d9e114f9144ecaedf0a92e61ee7aa",
-          "size": 2103044
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-darwin-amd64.tar.gz",
+          "sha256": "1f339a11c1e4702fe79f2fa379234ba8374919c0debfeb1be8f684f5587554ff",
+          "size": 2104271
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/smzdm-checkin-v0.1.4-darwin-arm64.tar.gz",
-          "sha256": "195fce551f94b0a54e3d9e7985c9ce185f2aadd41dfc17c6aeeb170779d1320c",
-          "size": 2012065
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/smzdm-checkin-v0.1.4-darwin-arm64.tar.gz",
+          "sha256": "885cc39b9ecc1c116d19b19aaccd6bb55044512075796cb062308f7889f27bb1",
+          "size": 2019283
         }
       }
     },
@@ -402,8 +485,8 @@
       "version": "0.1.4",
       "description": "每天汇总当天更新的剧集订阅，按播出时间发送清晰的追更提醒，按企业微信 512 字节上限自动分页",
       "author": "Mediary",
-      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official/subscribe-reminder",
-      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.48/official",
+      "homepage": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official/subscribe-reminder",
+      "source": "https://github.com/KyleYu2024/Mediary-Plugins/tree/plugins-v1.0.49/official",
       "license": "MIT",
       "api_version": 1,
       "min_mediary_version": "0.8.10",
@@ -414,24 +497,24 @@
       ],
       "artifacts": {
         "linux-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/subscribe-reminder-v0.1.4-linux-amd64.tar.gz",
-          "sha256": "6a244f6538905f319f71bb6f6ad3e49d0186534a7670f055c384eec6e3936030",
-          "size": 2403563
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-linux-amd64.tar.gz",
+          "sha256": "fe40b36402e02c8fd152d2d2a5199bbec5d8889f21252fb5c98e150c146f2274",
+          "size": 2397745
         },
         "linux-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/subscribe-reminder-v0.1.4-linux-arm64.tar.gz",
-          "sha256": "9289ab72ea740af1ca329e4692a55863fd1b5190ffbfff1f616f1637bc34fbf7",
-          "size": 2410317
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-linux-arm64.tar.gz",
+          "sha256": "6310fdecb3615ba86fcf0d28b3a289376e8e6a7d7bf4c2c3fbd04e34dfd2333a",
+          "size": 2408402
         },
         "darwin-amd64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/subscribe-reminder-v0.1.4-darwin-amd64.tar.gz",
-          "sha256": "c4a11750279aba729b368a58c4def44ca01fd6a6cd06ec29f88a13f7c5880ca2",
-          "size": 2255429
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-darwin-amd64.tar.gz",
+          "sha256": "d0ba37cbe72056fd99204d38e648dca5e61c98f79c59093290c77b73acc7ce6b",
+          "size": 2255366
         },
         "darwin-arm64": {
-          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.48/subscribe-reminder-v0.1.4-darwin-arm64.tar.gz",
-          "sha256": "566c5d73dc16437dfcfabab3e0538d49f734f4fe5faa24badcaba1024c55ec76",
-          "size": 2185479
+          "url": "https://github.com/KyleYu2024/Mediary-Plugins/releases/download/plugins-v1.0.49/subscribe-reminder-v0.1.4-darwin-arm64.tar.gz",
+          "sha256": "f759bced4eebc9f1ed06f83ca7950e5451d19a3775f9dbf05d4b93ca6e33f4ab",
+          "size": 2192392
         }
       }
     }
